@@ -35,31 +35,30 @@ export default function Hero() {
       <div className="mx-auto flex min-h-[85svh] max-w-[80rem] flex-col justify-center px-6 pt-32 pb-16 lg:min-h-[94vh] lg:pt-40 lg:pb-20">
         <div>
           <p className="fade-in visible mb-8 text-micro font-semibold uppercase text-cyan-soft">
-            Annual Partner Summit
+            BOT CONSULTING PRESENTS
           </p>
 
           <h1 className="rise visible font-display text-display text-cream">
-            Odyssey
-            <br />
-            <span className="italic text-orange-soft">2026</span>
+            GCC Leadership Summit{" "}
+            <span className="italic text-orange-soft">2027</span>
           </h1>
 
           <p className="fade-in visible mt-6 font-display text-h3 text-cyan-soft">
-            October 23–25
+            Leading What&apos;s Next, Together.
           </p>
 
           {/* Two lead paragraphs, so the second sits at mt-4 rather than mt-6: the pair
               should read as one block under the date, not as two unrelated taglines. */}
           <p className="fade-in visible mt-6 max-w-[46ch] text-lead text-cream/80">
-            Bringing together the people who build, lead, support and grow alongside us.
+            19–21 February 2027 · Udaipur, India
           </p>
 
           <p className="fade-in visible mt-4 max-w-[46ch] text-lead text-cream/80">
-            The work we do together spans countries, time zones and countless conversations. Once a year, we swap screens for face time and bring everyone together IRL.
+            Bringing together founders, industry voices, partners and GCC leaders to share perspectives on the decisions, capabilities and leadership practices shaping the next chapter.
           </p>
 
           <div className="fade-in visible mt-10 flex flex-wrap items-center gap-4">
-            <Button href="/recap">See the Recap</Button>
+            <Button href="#experience">Explore the Summit</Button>
           </div>
         </div>
       </div>

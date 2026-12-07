@@ -9,27 +9,29 @@ export default function AgendaTeaser() {
       <div className="mx-auto max-w-[80rem] px-6">
         <div className="max-w-[42rem]">
           <p className="fade-in visible text-micro font-semibold uppercase tracking-wider text-orange-deep">
-            Participants &amp; speakers
+            PARTICIPANTS &amp; SPEAKERS
           </p>
           <h3 className="rise visible mt-4 font-display text-h2 text-ink">
-            The first names are in.
+            The people shaping the leadership conversation.
           </h3>
           <p className="fade-in visible mt-5 text-body text-ink/80 leading-relaxed">
-            Founders, partners, and industry experts with real, hands-on experience in the field
-            &mdash; our first group of confirmed guests is ready to explore below. As for our
-            breakout sessions, we are putting the final touches on the lineup and will notify
-            invited guests as new topics are added.
+            Founders, partners, advisors and GCC leaders come together to examine the realities of
+            scaling, leadership capacity, ownership and trust.
+          </p>
+          <p className="fade-in visible mt-4 text-body text-ink/80 leading-relaxed">
+            The first group of invited speakers and participants will be introduced here as
+            confirmations are finalised.
           </p>
           <div className="fade-in visible mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
             <Button href="/speakers" className="rounded-full">
-              Meet the participants
+              Meet the Participants
             </Button>
             <Button
               href="/sessions"
               variant="quiet"
               className="rounded-full text-ink border-ink/30 hover:border-ink hover:bg-ink/5"
             >
-              See the breakout sessions
+              Explore the Sessions
             </Button>
           </div>
         </div>

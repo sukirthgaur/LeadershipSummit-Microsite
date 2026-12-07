@@ -1,6 +1,12 @@
-import type { Metadata } from "next";
-import RecapAccessForm from "@/components/recap/RecapAccessForm";
+import { notFound } from "next/navigation";
+// import type { Metadata } from "next";
+// import RecapAccessForm from "@/components/recap/RecapAccessForm";
 
+export default function AccessPage() {
+  notFound();
+}
+
+/* Previous summit page (Odyssey 2026)
 export const metadata: Metadata = {
   title: "Recap Access | Odyssey 2026",
   description: "Secure access to the Odyssey 2026 post-event recap.",
@@ -29,3 +35,4 @@ export const metadata: Metadata = {
 export default function AccessPage() {
   return <RecapAccessForm />;
 }
+*/

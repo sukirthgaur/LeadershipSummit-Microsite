@@ -30,12 +30,22 @@ export default function Stats() {
                   already correct — without JS, or under reduced motion, it just stands.
                   The 55ms step matches the `.row-in` stagger, so each figure starts
                   counting as its own cell fades in. */}
-              <p
-                data-count={stat.value}
-                data-count-delay={index * 55}
-                className="font-display text-h1 leading-none text-teal-dark tabular-nums"
-              >
-                {stat.value}
+              <p className="font-display text-h1 leading-none text-teal-dark tabular-nums whitespace-nowrap">
+                {stat.value.split(/(\d+)/).filter(Boolean).map((part, partIndex) =>
+                  /^\d+$/.test(part) ? (
+                    <span
+                      key={partIndex}
+                      data-count={part}
+                      data-count-delay={index * 55}
+                      className="inline-block text-center"
+                      style={{ width: `${part.length}ch` }}
+                    >
+                      {part}
+                    </span>
+                  ) : (
+                    <span key={partIndex}>{part}</span>
+                  )
+                )}
               </p>
               <p className="mx-auto mt-4 max-w-[22ch] text-small text-teal-base">{stat.note}</p>
             </li>

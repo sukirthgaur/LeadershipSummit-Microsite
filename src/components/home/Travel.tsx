@@ -9,9 +9,9 @@ export default function Travel() {
   return (
     <section id="contact" className="mx-auto max-w-[80rem] px-6 py-24 lg:py-32 scroll-mt-16 md:scroll-mt-20">
       <SectionHeading
-        kicker="Travel & Visa Assistance"
-        title="Your journey begins before you arrive."
-        description="Whether you’re travelling from across India or across continents, our team takes care of your invitation letters, visa guidance, accommodation, and local transport. Connect with us early so you can focus entirely on your experience."
+        kicker="TRAVEL & VISA ASSISTANCE"
+        title="Your journey to Udaipur begins here."
+        description="Whether you are travelling from within India or arriving from overseas, our team can assist with invitation letters, visa guidance and travel arrangements."
       />
 
       {/* A rule and a column split carry this now — it used to be a bordered white card. */}
@@ -22,13 +22,12 @@ export default function Travel() {
           </span>
           <h3 className="mt-5 font-display text-h3 text-ink break-words">Questions before your journey?</h3>
           <p className="mt-3 max-w-[42ch] text-small text-muted">
-            Reach out and we&rsquo;ll handle the logistics, so all you need to focus on is your
-            time with us in Jaipur.
+            Connect with us ahead of your journey so the necessary arrangements are in place. Reach out to the Summit team.
           </p>
           {/* The home page's only route to /faq — most of these questions are answered there
               before anyone needs to write an email. */}
           <Button href="/faq" variant="quiet" className="mt-6">
-            Read the FAQ
+            Read the FAQs
           </Button>
         </div>
 

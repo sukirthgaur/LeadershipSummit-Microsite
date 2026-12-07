@@ -1,14 +1,11 @@
 import Link from "next/link";
-import { SUMMIT_EMAIL } from "@/data/site";
 
 const footerLinks = [
-  { label: "Odyssey 2026 recap", href: "/recap" },
-  { label: "Highlights", href: "/highlights" },
-  { label: "Session insights", href: "/insights" },
-  { label: "Photo gallery", href: "/gallery" },
-  { label: "Original programme", href: "/sessions" },
+  { label: "Home", href: "/" },
+  { label: "Sessions", href: "/sessions" },
   { label: "Itinerary", href: "/itinerary" },
-  { label: "Guests and Speakers", href: "/speakers" },
+  { label: "Guests & Speakers", href: "/speakers" },
+  { label: "FAQs", href: "/faq" },
 ];
 
 export default function Footer() {
@@ -33,27 +30,23 @@ export default function Footer() {
               </a>
               <span className="h-5 w-px bg-white/20" aria-hidden="true" />
               <span className="font-display text-lg text-cream">
-                Odyssey <span className="text-orange-soft italic">2026</span>
+                GCC Leadership Summit <span className="text-orange-soft italic">2027</span>
               </span>
             </div>
             <p className="max-w-[34ch] text-small text-cream/70">
-              Building world-class Global Capability Centers.
+              Leading What&apos;s Next, Together.
             </p>
-            <p className="mt-2 text-small">
-              <a
-                href="https://www.blackrockhotels.com/ananta-spa-resort-jaipur/location"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-cream/75 transition-colors duration-300 hover:text-cyan-bright"
-              >
-                Ananta Spa &amp; Resort, Jaipur
-              </a>
+            <p className="mt-2 text-small text-cream/75">
+              19–21 February 2027 · Yaan, Udaipur, India
+            </p>
+            <p className="mt-2 text-small text-cream/70">
+              Presented by BOT Consulting.
             </p>
           </div>
 
           <div>
             <h2 className="mb-4 text-micro font-semibold uppercase tracking-wider text-cyan-bright">
-              Odyssey 2026
+              Summit
             </h2>
             <div className="flex flex-col space-y-2">
               {footerLinks.map((link) => (
@@ -73,15 +66,18 @@ export default function Footer() {
               Support
             </h2>
             <div className="flex flex-col space-y-2">
-              <a
-                href={`mailto:${SUMMIT_EMAIL}`}
-                className="text-small text-cream/75 transition-colors duration-300 hover:text-cyan-bright break-all"
+              <Link
+                href="/#contact"
+                className="text-small text-cream/75 transition-colors duration-300 hover:text-cyan-bright"
               >
-                {SUMMIT_EMAIL}
-              </a>
-              <p className="text-small text-cream/75 tabular-nums">
-                +91 92567 68903 | +91 85519 60354
-              </p>
+                Contact the Summit Team
+              </Link>
+              <Link
+                href="/faq#travel-visa-arrival"
+                className="text-small text-cream/75 transition-colors duration-300 hover:text-cyan-bright"
+              >
+                Travel &amp; Visa Assistance
+              </Link>
               <a
                 href="https://www.botconsulting.io/"
                 target="_blank"
@@ -95,16 +91,7 @@ export default function Footer() {
         </div>
 
         <p className="mt-14 border-t border-white/10 pt-6 text-micro tracking-normal text-cream/50">
-          © 2026 BOT Consulting ·{" "}
-          <a
-            href="https://www.blackrockhotels.com/ananta-spa-resort-jaipur/location"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="underline underline-offset-2 transition-colors hover:text-cyan-bright"
-          >
-            Ananta Spa &amp; Resort, Jaipur
-          </a>
-          , India · All rights reserved.
+          © 2027 BOT Consulting. All rights reserved.
         </p>
       </div>
     </footer>

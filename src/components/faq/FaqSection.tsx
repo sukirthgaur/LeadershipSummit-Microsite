@@ -1,3 +1,6 @@
+"use client";
+
+import { useEffect } from "react";
 import { Icon } from "@/components/ui/Icon";
 import type { FaqCategory } from "@/types";
 
@@ -5,11 +8,38 @@ type Props = {
   categories: FaqCategory[];
 };
 
+const toId = (title: string) =>
+  title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "");
+
 export default function FaqSection({ categories }: Props) {
+  useEffect(() => {
+    const syncHash = () => {
+      const id = window.location.hash.slice(1);
+      if (!id) return;
+      const el = document.getElementById(id);
+      if (el instanceof HTMLDetailsElement) {
+        el.open = true;
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    };
+
+    syncHash();
+    window.addEventListener("hashchange", syncHash);
+    return () => window.removeEventListener("hashchange", syncHash);
+  }, []);
+
   return (
     <div className="max-w-[58rem] border-b border-rule">
       {categories.map((category, index) => (
-        <details key={category.title} open={index === 0} className="group border-t border-rule">
+        <details
+          key={category.title}
+          id={toId(category.title)}
+          open={index === 0}
+          className="group border-t border-rule scroll-mt-24"
+        >
           <summary className="flex cursor-pointer list-none items-center gap-5 py-7 [&::-webkit-details-marker]:hidden">
             <span className="text-teal-mid transition-colors duration-300 group-hover:text-accent">
               <Icon name={category.icon} size={20} />

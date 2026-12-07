@@ -1,6 +1,12 @@
-import type { Metadata } from "next";
-import VolunteerClient from "@/components/volunteer/VolunteerClient";
+import { notFound } from "next/navigation";
+// import type { Metadata } from "next";
+// import VolunteerClient from "@/components/volunteer/VolunteerClient";
 
+export default function VolunteerPage() {
+  notFound();
+}
+
+/* Previous summit page (Odyssey 2026)
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
@@ -11,3 +17,4 @@ export const metadata: Metadata = {
 export default function VolunteerPage() {
   return <VolunteerClient />;
 }
+*/

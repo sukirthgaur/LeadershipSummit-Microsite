@@ -22,9 +22,8 @@ export default function EventExperience() {
     <section id="experience" className="py-24 lg:py-32">
       <div className="mx-auto max-w-[80rem] px-6">
         <SectionHeading
-          kicker="Event Experience"
-          title="Three days built around the conversations"
-          description="“Some of the best moments won’t be on the agenda. They’ll happen over shared meals, in breakout rooms and in conversations that carry on long after the session ends.”"
+          kicker="THE LEADERSHIP EXPERIENCE"
+          title="Five areas of leadership development."
         />
 
         <PillarMosaic tiles={tiles} />

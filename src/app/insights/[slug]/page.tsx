@@ -1,8 +1,13 @@
-import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getInsightBySlug, INSIGHTS } from "@/data/insights";
+// import type { Metadata } from "next";
+// import Link from "next/link";
+// import { getInsightBySlug, INSIGHTS } from "@/data/insights";
 
+export default async function InsightDetailPage() {
+  notFound();
+}
+
+/* Previous summit page (Odyssey 2026)
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
@@ -28,3 +33,4 @@ export default async function InsightDetailPage({ params }: Props) {
     </>
   );
 }
+*/

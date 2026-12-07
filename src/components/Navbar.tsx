@@ -7,7 +7,7 @@ import RecapLogoutButton from "@/components/recap/RecapLogoutButton";
 
 const navLinks = [
   { label: "Home", href: "/" },
-  { label: "Recap", href: "/recap" },
+  // { label: "Recap", href: "/recap" },
   { label: "Sessions", href: "/sessions" },
   { label: "Itinerary", href: "/itinerary" },
   { label: "Guests and Speakers", href: "/speakers" },
@@ -90,7 +90,7 @@ export default function Navbar() {
             })}
           </div>
 
-          <RecapLogoutButton />
+          {/* <RecapLogoutButton /> */}
 
           {/* Lands on the footer's Support block — the address and numbers live there already. */}
           <Link

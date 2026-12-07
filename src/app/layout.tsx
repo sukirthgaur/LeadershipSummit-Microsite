@@ -33,17 +33,17 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://partner-summit-26.botconsulting.io"),
-  title: "Odyssey 2026 | BOT Consulting's Annual Partner Summit — Jaipur",
+  title: "GCC Leadership Summit 2027 | BOT Consulting — Udaipur",
   description: SITE_DESCRIPTION,
   openGraph: {
-    title: "Odyssey 2026 — BOT Consulting's Annual Partner Summit",
+    title: "GCC Leadership Summit 2027 — Leading What's Next, Together.",
     description: SITE_DESCRIPTION,
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Odyssey 2026 — BOT Consulting's Annual Partner Summit",
+    title: "GCC Leadership Summit 2027 — Leading What's Next, Together.",
     description: SITE_DESCRIPTION,
   },
 };

@@ -1,8 +1,14 @@
-import type { Metadata } from "next";
-import GalleryClient from "@/components/gallery/GalleryClient";
-import PageHeader from "@/components/ui/PageHeader";
-import { getPublishedGalleryPhotos } from "@/data/postEvent";
+import { notFound } from "next/navigation";
+// import type { Metadata } from "next";
+// import GalleryClient from "@/components/gallery/GalleryClient";
+// import PageHeader from "@/components/ui/PageHeader";
+// import { getPublishedGalleryPhotos } from "@/data/postEvent";
 
+export default async function GalleryPage() {
+  notFound();
+}
+
+/* Previous summit page (Odyssey 2026)
 export const metadata: Metadata = {
   title: "Photo Gallery | Odyssey 2026",
   description: "A curated visual record of Odyssey, Partner Summit '26 in Jaipur.",
@@ -23,3 +29,4 @@ export default async function GalleryPage() {
     </>
   );
 }
+*/

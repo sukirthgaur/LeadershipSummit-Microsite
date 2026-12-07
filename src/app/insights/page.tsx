@@ -1,8 +1,14 @@
-import type { Metadata } from "next";
-import PageHeader from "@/components/ui/PageHeader";
-import InsightsLibrary from "@/components/insights/InsightsLibrary";
-import { INSIGHTS } from "@/data/insights";
+import { notFound } from "next/navigation";
+// import type { Metadata } from "next";
+// import PageHeader from "@/components/ui/PageHeader";
+// import InsightsLibrary from "@/components/insights/InsightsLibrary";
+// import { INSIGHTS } from "@/data/insights";
 
+export default function InsightsPage() {
+  notFound();
+}
+
+/* Previous summit page (Odyssey 2026)
 export const metadata: Metadata = {
   title: "Session Insights | Odyssey 2026",
   description: "The ideas and practical takeaways shared at Odyssey, Partner Summit '26.",
@@ -21,3 +27,4 @@ export default function InsightsPage() {
     </>
   );
 }
+*/

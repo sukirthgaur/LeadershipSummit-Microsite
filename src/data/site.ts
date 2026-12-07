@@ -1,5 +1,5 @@
 export const SITE_DESCRIPTION =
-  "Odyssey 2026: BOT Consulting’s Annual Partner Summit. This is where our community comes together in Jaipur: customers, partners and leaders sharing stories, celebrating what we’ve built and having a lot of fun along the way.";
+  "GCC Leadership Summit 2027: Leading What's Next, Together. Bringing together founders, industry voices, partners and GCC leaders in Udaipur, India from 19–21 February 2027.";
 
 export const SUMMIT_EMAIL = "partnersummit@botconsulting.io";
 
@@ -24,9 +24,9 @@ export const HIGHLIGHTS_THUMB = "/assets/highlights-thumb.webp";
  * page — add them here once confirmed and they render automatically.
  */
 export const SUMMIT_FACTS = [
-  { label: "Dates", value: "23–25 Oct 2026" },
+  { label: "Dates", value: "19–21 Feb 2027" },
   { label: "Duration", value: "Three days" },
-  { label: "Venue", value: "Ananta Spa & Resort, Jaipur" },
+  { label: "Venue", value: "Yaan, Udaipur, India" },
 ];
 
 /**
@@ -39,17 +39,25 @@ export const SUMMIT_FACTS = [
  */
 export const SUMMIT_STATS = [
   {
-    value: "9",
-    note: "Breakout sessions across our ecosystems, AI and industries",
+    value: "5",
+    note: "Leadership tracks",
     accent: "cyan",
   },
-  { value: "15+", note: "Guests and industry leaders", accent: "orange" },
   {
-    value: "4+",
-    note: "Keynotes and panels across business, technology and leadership",
+    value: "30/60/90",
+    note: "Day leadership development follow-through",
+    accent: "orange",
+  },
+  {
+    value: "10+",
+    note: "Guests",
     accent: "cyan",
   },
-  { value: "300+", note: "Attendees from across the globe", accent: "orange" },
+  {
+    value: "50+",
+    note: "Senior Leaders",
+    accent: "orange",
+  },
 ] as const;
 
 /**

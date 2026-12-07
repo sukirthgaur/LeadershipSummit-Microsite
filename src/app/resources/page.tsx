@@ -1,9 +1,12 @@
-import { redirect } from "next/navigation";
+import { notFound } from "next/navigation";
+// import { redirect } from "next/navigation";
 
-/**
- * Keeps previously shared /resources links useful after the report was retired.
- * Individual session-summary downloads remain available from /insights.
- */
+export default function ResourcesPage() {
+  notFound();
+}
+
+/* Previous summit page (Odyssey 2026)
 export default function ResourcesPage() {
   redirect("/insights");
 }
+*/
