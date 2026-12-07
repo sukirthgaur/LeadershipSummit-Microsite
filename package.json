@@ -2,6 +2,15 @@
   "name": "partner-summit",
   "version": "0.1.0",
   "private": true,
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git@github-work:sukirthgaur/PartnerSummit-Microsite.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
