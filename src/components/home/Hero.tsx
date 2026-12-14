@@ -1,35 +1,15 @@
 import Button from "@/components/ui/Button";
-import { gallery } from "@/data/gallery";
 
 export default function Hero() {
   return (
     <header id="hero" className="relative isolate">
-      {/*
-        The one asset that is unarguably real: footage of the actual event, now the ground
-        the headline stands on rather than a panel beside it. `isolate` keeps the -z-10
-        inside this header.
-
-        Keep `id="hero-video"`: PageScripts pauses it for prefers-reduced-motion by that id.
-
-        `brightness-[.45]` in place of a tinted overlay: dimming the footage itself keeps its
-        own colour, where a teal scrim washed it. The filter applies to the poster frame too,
-        so autoplay-blocked visitors get the same contrast. This one number is the only dial —
-        raise it and the cream headline starts to lose the frame's bright areas.
-      */}
       <div className="absolute inset-0 -z-10 overflow-hidden">
-        <video
-          id="hero-video"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          poster={gallery.heroStill.src ?? undefined}
-          aria-label={gallery.heroStill.alt}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/assets/hero-leadership-summit.png"
+          alt="GCC Leadership Summit group photo"
           className="h-full w-full object-cover object-[center_35%] brightness-[.45]"
-        >
-          <source src="/assets/hero.mp4" type="video/mp4" />
-        </video>
+        />
       </div>
 
       <div className="mx-auto flex min-h-[85svh] max-w-[80rem] flex-col justify-center px-6 pt-32 pb-16 lg:min-h-[94vh] lg:pt-40 lg:pb-20">

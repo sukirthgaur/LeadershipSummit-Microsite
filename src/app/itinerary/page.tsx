@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import ItineraryBoard from "@/components/itinerary/ItineraryBoard";
+// import ItineraryBoard from "@/components/itinerary/ItineraryBoard";
 import PageHeader from "@/components/ui/PageHeader";
-import { itineraryDays } from "@/data/itinerary";
+// import { itineraryDays } from "@/data/itinerary";
 
 export const metadata: Metadata = {
-  title: "Itinerary | Odyssey 2026",
+  title: "Itinerary | GCC Leadership Summit 2027",
   description:
-    "The shape of the three days at Odyssey 2026 — from arrival at Ananta Spa & Resort, Jaipur, to the journey home.",
+    "An overview of the three days at the GCC Leadership Summit, bringing together leadership sessions, peer conversations and opportunities to exchange experiences on building and leading global capability centres.",
 };
 
 export default function ItineraryPage() {
@@ -14,12 +14,18 @@ export default function ItineraryPage() {
     <>
       <PageHeader
         kicker="Itinerary"
-        title="What’s happening, when."
-        description="Here’s the plan for three days at Odyssey, from arrivals and sessions to celebrations, experiences and everything in between."
+        title="A shared perspective on what’s next."
+        description="An overview of the three days at the GCC Leadership Summit, bringing together leadership sessions, peer conversations and opportunities to exchange experiences on building and leading global capability centres."
+        action={
+          <span className="inline-flex items-center gap-2 rounded-full border border-cyan-bright/40 bg-cyan-bright/10 px-5 py-2.5 text-micro font-semibold tracking-normal text-cyan-bright uppercase">
+            <span className="h-2 w-2 rounded-full bg-cyan-bright" />
+            ITINERARY COMING SOON
+          </span>
+        }
       />
 
+      {/* Previous summit itinerary (Odyssey 2026)
       <div className="mx-auto max-w-[80rem] px-6 py-20 lg:py-28">
-        {/* The theme, set as an epigraph — it framed the days better than a card ever did. */}
         <figure className="fade-in visible mb-20 max-w-[34rem]">
           <blockquote className="font-display text-h2 text-ink italic">
             From Jaipur to the world.
@@ -31,6 +37,7 @@ export default function ItineraryPage() {
 
         <ItineraryBoard days={itineraryDays} />
       </div>
+      */}
     </>
   );
 }
