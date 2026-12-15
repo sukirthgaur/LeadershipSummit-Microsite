@@ -46,6 +46,16 @@ export const gallery = {
   dancers: resolve("dancers.webp", "Rajasthani folk dancers at the Odyssey 2025 cultural night"),
   /** Landscape. */
   ceremony: resolve("ceremony.webp", "The opening lamp-lighting ceremony at Odyssey 2025"),
+  /** Event Experience mosaic tiles (1.JPG - 9.JPG) */
+  mosaic1: resolve("2.JPG", "Situational Leadership"),
+  mosaic2: resolve("1.JPG", "GCC Leadership Summit"),
+  mosaic3: resolve("4.JPG", "CliftonStrengths"),
+  mosaic4: resolve("3.JPG", "GCC Leadership Summit"),
+  mosaic5: resolve("5.JPG", "Consulting Mindset, Stakeholder Influence & Ownership"),
+  mosaic6: resolve("6.JPG", "GCC Leadership Summit"),
+  mosaic7: resolve("7.JPG", "Leading Teams in the AI Era"),
+  mosaic8: resolve("8.JPG", "GCC Leadership Summit"),
+  mosaic9: resolve("9.JPG", "Talent Development & Leadership Pipeline"),
   /** Event Experience mosaic tiles (Keypad positions 2, 6, 8) */
   exp2: resolve("2.webp", "Moments from Odyssey 2025"),
   exp6: resolve("6.webp", "Moments from Odyssey 2025"),

@@ -14,35 +14,35 @@ export const pillars: Pillar[] = [
   {
     label: "01",
     title: "Situational Leadership®",
-    image: "sessions",
+    image: "mosaic1",
     accent: "cyan",
     body: "Diagnose what each team member needs to succeed, provide the right mix of direction and support, and adapt your leadership style as individuals grow.",
   },
   {
     label: "02",
     title: "CliftonStrengths® (from Gallup)",
-    image: "awards",
+    image: "mosaic3",
     accent: "orange",
     body: "Learn how you can help managers and teams appreciate the unique strengths of others.",
   },
   {
     label: "03",
     title: "Consulting Mindset, Stakeholder Influence & Ownership",
-    image: "sri",
+    image: "mosaic5",
     accent: "teal",
     body: "Think like an advisor and own outcomes.",
   },
   {
     label: "04",
     title: "Leading Teams in the AI Era",
-    image: "evening",
+    image: "mosaic7",
     accent: "orange",
     body: "Rethink roles and ways of working, keeping human judgement at the centre.",
   },
   {
     label: "05",
     title: "Talent Development & Leadership Pipeline",
-    image: "groupPhoto",
+    image: "mosaic9",
     accent: "cyan",
     body: "Prepare the leaders your GCC will need tomorrow.",
   },
@@ -54,8 +54,8 @@ export const pillars: Pillar[] = [
  * show of the place. `dancers` sits next to Evenings in Jaipur on purpose.
  */
 export const pillarFillers = [
-  "exp2",
-  "ananta",
-  "exp6",
-  "exp8",
+  "mosaic2",
+  "mosaic4",
+  "mosaic6",
+  "mosaic8",
 ] satisfies (keyof typeof gallery)[];
