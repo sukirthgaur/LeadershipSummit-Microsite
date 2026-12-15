@@ -3,7 +3,7 @@ import { ImageResponse } from "next/og";
 // Rendered once at build time, so link previews aren't a blank card.
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Odyssey 2026 — BOT Consulting's Annual Partner Summit, Jaipur";
+export const alt = "GCC Leadership Summit 2027 — Leading What's Next, Together.";
 
 export default function OpengraphImage() {
   return new ImageResponse(
@@ -27,18 +27,18 @@ export default function OpengraphImage() {
         }}
       >
         <div style={{ fontSize: 24, letterSpacing: 6, color: "#7dd8e5", textTransform: "uppercase" }}>
-          BOT&rsquo;s Annual Partner Summit
+          BOT Consulting Presents
         </div>
-        <div style={{ display: "flex", alignItems: "baseline", gap: 24, marginTop: 24 }}>
-          <div style={{ fontSize: 130, letterSpacing: -3 }}>Odyssey</div>
-          <div style={{ fontSize: 130, letterSpacing: -3, color: "#f8a370", fontStyle: "italic" }}>
-            2026
+        <div style={{ display: "flex", alignItems: "baseline", gap: 20, marginTop: 24, flexWrap: "wrap" }}>
+          <div style={{ fontSize: 78, letterSpacing: -2 }}>GCC Leadership Summit</div>
+          <div style={{ fontSize: 78, letterSpacing: -2, color: "#f8a370", fontStyle: "italic" }}>
+            2027
           </div>
         </div>
         <div style={{ width: 96, height: 1, background: "rgba(250,245,238,.35)", margin: "34px 0" }} />
-        <div style={{ fontSize: 32 }}>October 23&ndash;25, 2026</div>
+        <div style={{ fontSize: 32 }}>19&ndash;21 February 2027</div>
         <div style={{ fontSize: 26, color: "rgba(250,245,238,.65)", marginTop: 12 }}>
-          Ananta Spa &amp; Resort &middot; Jaipur, India
+          Yaan &middot; Udaipur, India
         </div>
       </div>
     ),
