@@ -32,7 +32,11 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://partner-summit-26.botconsulting.io"),
+  metadataBase: new URL(
+    process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "https://leadership-summit-microsite.vercel.app"
+  ),
   title: "GCC Leadership Summit 2027 | BOT Consulting — Udaipur",
   description: SITE_DESCRIPTION,
   openGraph: {
