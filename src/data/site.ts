@@ -1,7 +1,7 @@
 export const SITE_DESCRIPTION =
   "GCC Leadership Summit 2027: Leading What's Next, Together. Bringing together founders, industry voices, partners and GCC leaders in Udaipur, India from 19–21 February 2027.";
 
-export const SUMMIT_EMAIL = "partnersummit@botconsulting.io";
+export const SUMMIT_EMAIL = "leadershipsummit@botconsulting.io ";
 
 const compose = (subject: string, body = "") =>
   `mailto:${SUMMIT_EMAIL}?subject=${encodeURIComponent(subject)}` +
