@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -31,6 +31,15 @@ const Wordmark = () => (
 export default function Navbar() {
   const pathname = usePathname();
   const detailsRef = useRef<HTMLDetailsElement>(null);
+  const [scrolled, setScrolled] = useState(false);
+
+  // Track scroll position for subtle frosted navbar transition
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   // Close mobile menu on route change
   useEffect(() => {
@@ -56,8 +65,18 @@ export default function Navbar() {
   };
 
   return (
-    <nav className="fixed top-0 left-0 z-100 w-full bg-transparent pointer-events-none">
-      <div className="mx-auto flex max-w-[82rem] items-center justify-between gap-4 px-6 py-5">
+    <nav
+      className={`fixed top-0 left-0 z-100 w-full border-b transition-all duration-300 ease-out ${
+        scrolled
+          ? "border-teal-dark/8 bg-white/45 shadow-[0_6px_28px_rgba(24,57,68,0.05)] backdrop-blur-md"
+          : "pointer-events-none border-transparent bg-transparent backdrop-blur-none"
+      }`}
+    >
+      <div
+        className={`mx-auto flex max-w-[82rem] items-center justify-between gap-4 px-6 transition-all duration-300 ease-out ${
+          scrolled ? "py-3.5" : "py-5"
+        }`}
+      >
         <div className="pointer-events-auto">
           <Wordmark />
         </div>

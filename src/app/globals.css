@@ -296,29 +296,35 @@
   }
 
   /* ---------------------------------------------------------------
-     Refined ambient hero backdrop & minimal motion system.
-     Shared across Home, Sessions, Itinerary, Speakers, and FAQ.
+     Fixed viewport ambient gradient backdrop.
+     Content scrolls smoothly over this layer on every page.
      --------------------------------------------------------------- */
-  .hero-backdrop {
-    position: relative;
-    isolation: isolate;
-    overflow: clip;
+  .site-gradient-bg {
+    position: fixed;
+    inset: 0;
+    z-index: -10;
+    pointer-events: none;
+    overflow: hidden;
     background:
-      radial-gradient(ellipse 62% 76% at 0% 34%, rgba(248, 194, 162, 0.54) 0%, rgba(248, 194, 162, 0) 72%),
-      radial-gradient(ellipse 62% 80% at 100% 30%, rgba(145, 216, 226, 0.58) 0%, rgba(145, 216, 226, 0) 72%),
+      radial-gradient(ellipse 62% 76% at 0% 34%, rgba(248, 194, 162, 0.56) 0%, rgba(248, 194, 162, 0) 72%),
+      radial-gradient(ellipse 62% 80% at 100% 30%, rgba(145, 216, 226, 0.6) 0%, rgba(145, 216, 226, 0) 72%),
       linear-gradient(180deg, #f8fcfc 0%, #f3f9fa 68%, #f6fafb 100%);
   }
-  .hero-backdrop::before {
+  .site-gradient-bg::before {
     content: "";
     position: absolute;
     inset: -12%;
-    z-index: -1;
     pointer-events: none;
     background:
       radial-gradient(circle at 18% 42%, rgba(248, 194, 162, 0.24) 0%, transparent 45%),
       radial-gradient(circle at 82% 36%, rgba(125, 216, 229, 0.26) 0%, transparent 46%);
     animation: hero-glow-drift 16s ease-in-out infinite alternate;
     will-change: transform, opacity;
+  }
+
+  /* Hero section container — lets the fixed .site-gradient-bg show through. */
+  .hero-backdrop {
+    position: relative;
   }
 
   /* Staggered hero entrance — smooth cubic-bezier rise, GPU-only. */
@@ -412,6 +418,7 @@
     transition: none;
     animation: none;
   }
+  .site-gradient-bg::before,
   .hero-backdrop::before {
     animation: none;
   }

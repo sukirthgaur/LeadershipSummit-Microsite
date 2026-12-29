@@ -12,8 +12,8 @@ export const metadata: Metadata = {
 
 export default function ItineraryPage() {
   return (
-    <div className="bg-[#f6fafb]">
-      {/* Hero + Three-day Programme Outline sharing the soft peach-to-aqua Figma backdrop */}
+    <div>
+      {/* Hero + Three-day Programme Outline over the fixed gradient backdrop */}
       <section className="hero-backdrop px-6 pt-36 pb-12 lg:pt-44 lg:pb-16">
         <div className="mx-auto max-w-[56rem] text-center">
           <p

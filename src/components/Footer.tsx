@@ -10,7 +10,7 @@ const footerLinks = [
 
 export default function Footer() {
   return (
-    <footer className="w-full border-t border-teal-dark/10 bg-white text-ink">
+    <footer className="w-full border-t border-teal-dark/10 bg-white/95 backdrop-blur-sm text-ink">
       <div className="mx-auto max-w-[80rem] px-6 pt-16 pb-10">
         <div className="grid gap-12 md:grid-cols-[1.6fr_1fr_1fr]">
           <div>

@@ -10,8 +10,8 @@ export const metadata: Metadata = {
 
 export default function FaqPage() {
   return (
-    <div className="bg-[#f6fafb]">
-      {/* Hero + Accordion overlapping the soft peach-to-aqua Figma backdrop */}
+    <div>
+      {/* Hero + Accordion over the fixed gradient backdrop */}
       <section className="hero-backdrop px-6 pt-36 pb-20 lg:pt-44 lg:pb-28">
         <div className="mx-auto max-w-[56rem] text-center">
           <p

@@ -13,8 +13,8 @@ export const metadata: Metadata = {
 
 export default function SessionsPage() {
   return (
-    <div className="bg-[#f6fafb]">
-      {/* Hero + Coming Soon Card sharing the soft peach-to-aqua Figma backdrop */}
+    <div>
+      {/* Hero + Coming Soon Card over the fixed gradient backdrop */}
       <section className="hero-backdrop px-6 pt-36 pb-10 lg:pt-44 lg:pb-12">
         <div className="mx-auto max-w-[56rem] text-center">
           <p
@@ -70,30 +70,32 @@ export default function SessionsPage() {
         </div>
       </section>
 
-      {/* Five leadership development tracks overview list */}
+      {/* Five leadership development tracks table card */}
       <section className="px-6 pt-4 pb-20 lg:pt-6 lg:pb-28">
-        <div className="mx-auto max-w-[74rem] border-t border-teal-dark/10">
-          {pillars.map((track, index) => (
-            <div
-              key={track.label}
-              className={`row-in visible group grid grid-cols-1 gap-3 border-b border-teal-dark/10 px-4 py-7 transition-colors duration-300 hover:bg-panel-cyan/45 sm:px-6 lg:grid-cols-[4.5rem_1.2fr_1.4fr] lg:items-start lg:gap-8 lg:py-8 ${
-                index % 2 === 0
-                  ? "bg-[linear-gradient(90deg,#e8f6f7_0%,#f3fafb_45%,#f6fafb_100%)]"
-                  : "bg-transparent"
-              }`}
-              style={{ "--i": index } as React.CSSProperties}
-            >
-              <span className="text-micro font-semibold tracking-wider text-teal-mid transition-colors duration-300 group-hover:text-accent">
-                {track.label}
-              </span>
-              <h3 className="font-display text-[clamp(1.1rem,1.6vw,1.3rem)] leading-[1.3] font-semibold tracking-[-0.01em] text-ink transition-transform duration-300 group-hover:translate-x-0.5">
-                {track.title}
-              </h3>
-              <p className="max-w-[52ch] text-[0.925rem] leading-[1.68] text-muted">
-                {track.body}
-              </p>
-            </div>
-          ))}
+        <div className="card-xl card-lift mx-auto max-w-[74rem] overflow-hidden border border-teal-dark/8 bg-white shadow-[0_20px_60px_rgba(24,57,68,0.06)]">
+          <div className="divide-y divide-teal-dark/8">
+            {pillars.map((track, index) => (
+              <div
+                key={track.label}
+                className={`row-in visible group grid grid-cols-1 gap-4 px-6 py-7 transition-colors duration-300 hover:bg-panel-cyan/45 sm:px-8 lg:grid-cols-[4.5rem_1.2fr_1.4fr] lg:items-center lg:gap-8 lg:py-8 ${
+                  index % 2 === 0 ? "bg-white" : "bg-[#f2f9fa]"
+                }`}
+                style={{ "--i": index } as React.CSSProperties}
+              >
+                <div>
+                  <span className="inline-flex h-8 min-w-8 items-center justify-center rounded-full border border-teal-dark/15 bg-panel-cyan/70 px-2.5 text-micro font-semibold tracking-normal text-teal-dark transition-colors duration-300 group-hover:border-teal-dark group-hover:bg-teal-dark group-hover:text-white">
+                    {track.label}
+                  </span>
+                </div>
+                <h3 className="font-display text-[clamp(1.08rem,1.5vw,1.28rem)] leading-[1.28] font-semibold tracking-[-0.015em] text-ink transition-transform duration-300 group-hover:translate-x-0.5">
+                  {track.title}
+                </h3>
+                <p className="max-w-[52ch] text-[0.925rem] leading-[1.68] text-muted">
+                  {track.body}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

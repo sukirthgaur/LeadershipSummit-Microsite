@@ -7,7 +7,7 @@ import { gallery } from "@/data/gallery";
 
 export default function HomePage() {
   return (
-    <div className="bg-[#f6fafb]">
+    <div>
       <Hero />
       <Stats />
       <EventExperience />

@@ -95,7 +95,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
      `position: sticky` for everything inside it. See the note on the rule. */
   return (
     <html lang="en" className={`${ppmori.variable} ${jakarta.variable} ${poppins.variable} scroll-smooth`}>
-      <body className="bg-surface font-sans text-ink antialiased">
+      <body className="bg-[#f6fafb] font-sans text-ink antialiased">
+        <div className="site-gradient-bg" aria-hidden="true" />
         <Navbar />
         {children}
         <Footer />
