@@ -1,59 +1,81 @@
 import Button from "@/components/ui/Button";
-import { Icon } from "@/components/ui/Icon";
-import SectionHeading from "@/components/ui/SectionHeading";
+import Photo, { type Shot } from "@/components/ui/Photo";
 import { SUMMIT_EMAIL } from "@/data/site";
 
 const PHONE = "+91 92567 68903 | +91 85519 60354";
 
-export default function Travel() {
+export default function Travel({ shot }: { shot: Shot }) {
   return (
-    <section id="contact" className="mx-auto max-w-[80rem] px-6 py-24 lg:py-32 scroll-mt-16 md:scroll-mt-20">
-      <SectionHeading
-        kicker="TRAVEL & VISA ASSISTANCE"
-        title="Your journey to Udaipur begins here."
-        description="Whether you are travelling from within India or arriving from overseas, our team can assist with invitation letters, visa guidance and travel arrangements."
-      />
-
-      {/* A rule and a column split carry this now — it used to be a bordered white card. */}
-      <div className="grid gap-12 border-t border-rule pt-12 lg:grid-cols-2 lg:gap-24 overflow-hidden">
-        <div className="fade-in visible">
-          <span className="text-accent">
-            <Icon name="luggage" size={30} />
-          </span>
-          <h3 className="mt-5 font-display text-h3 text-ink break-words">Questions before your journey?</h3>
-          <p className="mt-3 max-w-[42ch] text-small text-muted">
-            Connect with us ahead of your journey so the necessary arrangements are in place. Reach out to the Summit team.
+    <section id="contact" className="px-6 py-24 lg:py-28 scroll-mt-16 md:scroll-mt-20">
+      <div className="mx-auto max-w-[74rem]">
+        <div className="mx-auto mb-14 max-w-[46rem] text-center">
+          <p className="fade-in visible mb-5 inline-flex items-center gap-2.5 text-micro font-semibold uppercase text-muted">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
+            TRAVEL &amp; VISA ASSISTANCE
           </p>
-          {/* The home page's only route to /faq — most of these questions are answered there
-              before anyone needs to write an email. */}
-          <Button href="/faq" variant="quiet" className="mt-6">
-            Read the FAQs
-          </Button>
+          <h2 className="rise visible font-display text-h2 font-semibold uppercase tracking-tight text-ink">
+            Your journey to Udaipur begins here.
+          </h2>
+          <p className="fade-in visible mx-auto mt-5 max-w-[54ch] text-small leading-relaxed text-muted lg:text-[0.95rem]">
+            Whether you are travelling from within India or arriving from overseas, our team can
+            assist with invitation letters, visa guidance and travel arrangements. Connect with us
+            ahead of your journey so the necessary arrangements are in place.
+          </p>
         </div>
 
-        <dl className="space-y-8 min-w-0">
-          <div className="row-in visible" style={{ "--i": 0 } as React.CSSProperties}>
-            <dt className="mb-2 flex items-center gap-2.5 text-micro font-semibold uppercase text-muted">
-              <Icon name="mail" size={15} />
-              Email
-            </dt>
-            <dd className="min-w-0">
-              <a
-                href={`mailto:${SUMMIT_EMAIL}`}
-                className="font-display text-lead sm:text-h3 text-ink underline decoration-rule decoration-1 underline-offset-[6px] transition-colors duration-300 hover:decoration-accent hover:text-accent break-all"
+        <div className="grid items-stretch gap-6 lg:grid-cols-2 lg:gap-8">
+          <div className="card-xl fade-in visible flex flex-col justify-between border border-teal-dark/8 bg-white p-8 shadow-[0_18px_50px_rgba(24,57,68,0.05)] lg:p-10">
+            <div>
+              <h3 className="font-display text-h3 font-semibold uppercase tracking-tight text-ink break-words">
+                Questions before your journey?
+              </h3>
+              <p className="mt-2 text-small text-muted">Reach out to the Summit team.</p>
+
+              <dl className="mt-8 space-y-6 border-t border-teal-dark/10 pt-7 min-w-0">
+                <div>
+                  <dt className="mb-1.5 text-micro font-semibold uppercase tracking-wider text-muted">
+                    Email
+                  </dt>
+                  <dd className="min-w-0">
+                    <a
+                      href={`mailto:${SUMMIT_EMAIL}`}
+                      className="font-display text-lead font-medium text-ink transition-colors duration-300 hover:text-teal-mid break-all"
+                    >
+                      {SUMMIT_EMAIL}
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt className="mb-1.5 text-micro font-semibold uppercase tracking-wider text-muted">
+                    Phone
+                  </dt>
+                  <dd className="font-display text-lead font-medium text-ink tabular-nums break-words">
+                    {PHONE}
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <div className="mt-9">
+              <Button
+                href="/faq"
+                variant="quiet"
+                className="border-teal-dark/20 bg-white px-6 py-3 text-ink hover:border-teal-dark hover:bg-panel-cyan/40"
               >
-                {SUMMIT_EMAIL}
-              </a>
-            </dd>
+                Read the FAQs
+              </Button>
+            </div>
           </div>
-          <div className="row-in visible" style={{ "--i": 1 } as React.CSSProperties}>
-            <dt className="mb-2 flex items-center gap-2.5 text-micro font-semibold uppercase text-muted">
-              <Icon name="phone" size={15} />
-              Phone
-            </dt>
-            <dd className="font-display text-lead sm:text-h3 text-ink tabular-nums break-words">{PHONE}</dd>
+
+          <div className="card-xl img-in visible group relative min-h-[20rem] overflow-hidden border border-teal-dark/8 bg-white shadow-[0_18px_50px_rgba(24,57,68,0.05)]">
+            <div className="absolute inset-0 transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]">
+              <Photo
+                shot={shot}
+                sizes="(max-width: 1024px) 92vw, 37rem"
+              />
+            </div>
           </div>
-        </dl>
+        </div>
       </div>
     </section>
   );

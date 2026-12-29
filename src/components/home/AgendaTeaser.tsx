@@ -1,38 +1,39 @@
+import Link from "next/link";
 import Button from "@/components/ui/Button";
 
 export default function AgendaTeaser() {
   return (
-    <section
-      id="agenda"
-      className="relative my-8 border-y border-orange-bright/15 bg-[linear-gradient(135deg,#fff8f2_0%,#feeede_50%,#fdeadf_100%)] py-20 lg:py-28"
-    >
-      <div className="mx-auto max-w-[80rem] px-6">
-        <div className="max-w-[42rem]">
-          <p className="fade-in visible text-micro font-semibold uppercase tracking-wider text-orange-deep">
+    <section id="agenda" className="px-6 py-8 lg:py-12">
+      <div className="card-xl relative mx-auto max-w-[74rem] overflow-hidden bg-[radial-gradient(ellipse_60%_70%_at_95%_95%,rgba(42,138,138,0.55)_0%,rgba(24,57,68,0)_70%),radial-gradient(ellipse_45%_55%_at_10%_10%,rgba(25,75,88,0.5)_0%,rgba(16,45,52,0)_70%),linear-gradient(135deg,#0f2d36_0%,#153b46_50%,#184f57_100%)] px-6 py-20 text-center text-white shadow-[0_24px_70px_rgba(16,45,52,0.18)] sm:px-12 lg:py-28">
+        <div className="relative mx-auto max-w-[46rem]">
+          <p className="fade-in visible inline-flex items-center gap-2.5 text-micro font-semibold uppercase text-cyan-soft/90">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
             PARTICIPANTS &amp; SPEAKERS
           </p>
-          <h3 className="rise visible mt-4 font-display text-h2 text-ink">
+          <h2 className="rise visible mt-6 font-display text-h1 font-semibold uppercase tracking-tight text-white">
             The people shaping the leadership conversation.
-          </h3>
-          <p className="fade-in visible mt-5 text-body text-ink/80 leading-relaxed">
+          </h2>
+          <p className="fade-in visible mx-auto mt-6 max-w-[54ch] text-body leading-relaxed text-cream/80">
             Founders, partners, advisors and GCC leaders come together to examine the realities of
             scaling, leadership capacity, ownership and trust.
           </p>
-          <p className="fade-in visible mt-4 text-body text-ink/80 leading-relaxed">
+          <p className="fade-in visible mx-auto mt-3 max-w-[48ch] text-small leading-relaxed text-cream/65">
             The first group of invited speakers and participants will be introduced here as
             confirmations are finalised.
           </p>
-          <div className="fade-in visible mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
-            <Button href="/speakers" className="rounded-full">
+          <div className="fade-in visible mt-10 flex flex-wrap items-center justify-center gap-4">
+            <Button
+              href="/speakers"
+              className="bg-[#d6f2f5] px-7 py-3.5 text-[#102d34] hover:bg-cyan-soft"
+            >
               Meet the Participants
             </Button>
-            <Button
+            <Link
               href="/sessions"
-              variant="quiet"
-              className="rounded-full text-ink border-ink/30 hover:border-ink hover:bg-ink/5"
+              className="inline-flex items-center rounded-full border border-white/25 bg-transparent px-7 py-3.5 text-small font-semibold text-white transition-colors duration-300 hover:border-white/55 hover:bg-white/10"
             >
               Explore the Sessions
-            </Button>
+            </Link>
           </div>
         </div>
       </div>

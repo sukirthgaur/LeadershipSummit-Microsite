@@ -2,35 +2,16 @@ import { SUMMIT_STATS } from "@/data/site";
 
 export default function Stats() {
   return (
-    <section className="border-y border-rule bg-surface-sunk">
-      <div className="mx-auto max-w-[80rem] px-6 py-16 lg:py-20">
-        {/*
-          A plain list, not a <dl>. The figure reads above its caption, which in a
-          description list is <dd> before <dt> — invalid, and no reordering trick is
-          worth the markup when neither element is doing semantic work here.
-        */}
-        <ul className="grid grid-cols-2 gap-x-8 gap-y-12 lg:grid-cols-4 lg:gap-x-12">
+    <section className="relative z-10 -mt-12 px-6 lg:-mt-16">
+      <div className="card-xl mx-auto max-w-[74rem] border border-teal-dark/8 bg-white px-6 py-8 shadow-[0_24px_60px_rgba(24,57,68,0.06)] sm:px-10 lg:py-10">
+        <ul className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-[0.8fr_1.7fr_0.8fr_0.9fr] lg:gap-0 lg:divide-x lg:divide-teal-dark/10">
           {SUMMIT_STATS.map((stat, index) => (
             <li
               key={stat.note}
-              className="row-in visible text-center"
+              className="row-in visible flex flex-col justify-center lg:px-8 lg:first:pl-2 lg:last:pr-2"
               style={{ "--i": index } as React.CSSProperties}
             >
-              <span
-                aria-hidden="true"
-                className={`mx-auto mb-6 block h-[3px] w-20 lg:w-24 ${
-                  stat.accent === "cyan" ? "bg-cyan-bright" : "bg-orange-bright"
-                }`}
-              />
-              {/* font-display as well as tabular-nums: Poppins ships no `tnum`, so the
-                  figures only align on the display face.
-
-                  data-count hands the figure to the counter in PageScripts. The final
-                  value stays in the markup, so this only ever animates a number that is
-                  already correct — without JS, or under reduced motion, it just stands.
-                  The 55ms step matches the `.row-in` stagger, so each figure starts
-                  counting as its own cell fades in. */}
-              <p className="font-display text-h1 leading-none text-teal-dark tabular-nums whitespace-nowrap">
+              <p className="font-display text-h2 leading-none font-semibold text-ink tabular-nums whitespace-nowrap">
                 {stat.value.split(/(\d+)/).filter(Boolean).map((part, partIndex) =>
                   /^\d+$/.test(part) ? (
                     <span
@@ -47,7 +28,9 @@ export default function Stats() {
                   )
                 )}
               </p>
-              <p className="mx-auto mt-4 max-w-[22ch] text-small text-teal-base">{stat.note}</p>
+              <p className="mt-2.5 text-micro font-medium uppercase tracking-[0.08em] text-muted">
+                {stat.note}
+              </p>
             </li>
           ))}
         </ul>

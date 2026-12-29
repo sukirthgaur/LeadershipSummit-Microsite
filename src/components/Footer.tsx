@@ -10,50 +10,47 @@ const footerLinks = [
 
 export default function Footer() {
   return (
-    <footer className="w-full border-t border-rule-light bg-teal-dark text-cream mt-24">
+    <footer className="w-full border-t border-teal-dark/10 bg-white text-ink">
       <div className="mx-auto max-w-[80rem] px-6 pt-16 pb-10">
-        <div className="grid gap-12 md:grid-cols-[1.5fr_1fr_1fr]">
+        <div className="grid gap-12 md:grid-cols-[1.6fr_1fr_1fr]">
           <div>
-            <div className="mb-5 flex items-center gap-3.5">
-              <a
-                href="https://www.botconsulting.io/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="transition-opacity hover:opacity-80"
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/assets/bot-logo-light.svg"
-                  alt="BOT Consulting"
-                  className="h-8 w-auto"
-                />
-              </a>
-              <span className="h-5 w-px bg-white/20" aria-hidden="true" />
-              <span className="font-display text-lg text-cream">
-                GCC Leadership Summit <span className="text-orange-soft italic">2027</span>
-              </span>
-            </div>
-            <p className="max-w-[34ch] text-small text-cream/70">
+            <a
+              href="https://www.botconsulting.io/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex transition-opacity hover:opacity-80"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/assets/bot-logo-dark.svg"
+                alt="BOT Consulting"
+                className="h-8 w-auto"
+              />
+            </a>
+            <p className="mt-5 font-display text-lg font-semibold uppercase tracking-wide text-teal-dark">
+              GCC Leadership Summit 2027
+            </p>
+            <p className="mt-1 text-small text-ink/75">
               Leading What&apos;s Next, Together.
             </p>
-            <p className="mt-2 text-small text-cream/75">
+            <p className="mt-3 text-micro uppercase tracking-wider text-muted">
               19–21 February 2027 · Yaan, Udaipur, India
             </p>
-            <p className="mt-2 text-small text-cream/70">
-              Presented by BOT Consulting.
+            <p className="mt-3 max-w-[38ch] text-small text-muted">
+              Presented by BOT Consulting, building world-class Global Capability Centres.
             </p>
           </div>
 
           <div>
-            <h2 className="mb-4 text-micro font-semibold uppercase tracking-wider text-cyan-bright">
+            <h2 className="mb-4 text-micro font-semibold uppercase tracking-wider text-muted">
               Summit
             </h2>
-            <div className="flex flex-col space-y-2">
+            <div className="flex flex-col space-y-2.5">
               {footerLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-small text-cream/75 transition-colors duration-300 hover:text-cyan-bright"
+                  className="text-small text-ink/80 transition-colors duration-300 hover:text-teal-mid"
                 >
                   {link.label}
                 </Link>
@@ -62,19 +59,19 @@ export default function Footer() {
           </div>
 
           <div>
-            <h2 className="mb-4 text-micro font-semibold uppercase tracking-wider text-cyan-bright">
+            <h2 className="mb-4 text-micro font-semibold uppercase tracking-wider text-muted">
               Support
             </h2>
-            <div className="flex flex-col space-y-2">
+            <div className="flex flex-col space-y-2.5">
               <Link
                 href="/#contact"
-                className="text-small text-cream/75 transition-colors duration-300 hover:text-cyan-bright"
+                className="text-small text-ink/80 transition-colors duration-300 hover:text-teal-mid"
               >
                 Contact the Summit Team
               </Link>
               <Link
                 href="/faq#travel-visa-arrival"
-                className="text-small text-cream/75 transition-colors duration-300 hover:text-cyan-bright"
+                className="text-small text-ink/80 transition-colors duration-300 hover:text-teal-mid"
               >
                 Travel &amp; Visa Assistance
               </Link>
@@ -82,7 +79,7 @@ export default function Footer() {
                 href="https://www.botconsulting.io/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-small text-cream/75 transition-colors duration-300 hover:text-cyan-bright"
+                className="text-small text-ink/80 transition-colors duration-300 hover:text-teal-mid"
               >
                 botconsulting.io
               </a>
@@ -90,7 +87,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <p className="mt-14 border-t border-white/10 pt-6 text-micro tracking-normal text-cream/50">
+        <p className="mt-14 border-t border-teal-dark/10 pt-6 text-micro tracking-normal text-muted">
           © 2027 BOT Consulting. All rights reserved.
         </p>
       </div>

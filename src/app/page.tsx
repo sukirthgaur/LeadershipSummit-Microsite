@@ -3,18 +3,16 @@ import EventExperience from "@/components/home/EventExperience";
 import Hero from "@/components/home/Hero";
 import Stats from "@/components/home/Stats";
 import Travel from "@/components/home/Travel";
+import { gallery } from "@/data/gallery";
 
 export default function HomePage() {
   return (
-    <>
+    <div className="bg-[#f6fafb]">
       <Hero />
-      {/* The figures land first after the video, then the carousel expands on them. */}
       <Stats />
       <EventExperience />
-      {/* The programme before the paperwork: who is coming and what they'll talk about, then
-          the travel and visa help. Relive'25 has its own page at /relive. */}
       <AgendaTeaser />
-      <Travel />
-    </>
+      <Travel shot={gallery.mosaic8} />
+    </div>
   );
 }

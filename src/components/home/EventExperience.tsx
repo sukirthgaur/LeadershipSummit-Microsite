@@ -1,32 +1,29 @@
-import PillarMosaic, { type MosaicTile } from "@/components/home/PillarMosaic";
-import SectionHeading from "@/components/ui/SectionHeading";
+import LeadershipCards, { type LeadershipCardItem } from "@/components/home/LeadershipCards";
 import { gallery } from "@/data/gallery";
 import { pillarFillers, pillars } from "@/data/pillars";
 
 export default function EventExperience() {
-  /* Resolved here, on the server: gallery.ts touches the filesystem at module load, so the
-     tiles receive finished Shot objects rather than importing it.
+  const items: LeadershipCardItem[] = pillars.map((pillar) => ({
+    ...pillar,
+    shot: gallery[pillar.image],
+  }));
 
-     Alternating pillar, photo, pillar, photo… — five pillars against four fillers means the
-     last pillar contributes no trailing photo, which lands on exactly nine tiles and puts a
-     content tile in both the first and last cell of the grid. */
-  const tiles: MosaicTile[] = pillars.flatMap((pillar, index) => {
-    const filler = pillarFillers[index];
-    return [
-      { kind: "content" as const, ...pillar, shot: gallery[pillar.image] },
-      ...(filler ? [{ kind: "photo" as const, shot: gallery[filler] }] : []),
-    ];
-  });
+  const galleryShots = pillarFillers.map((key) => gallery[key]);
 
   return (
-    <section id="experience" className="py-24 lg:py-32">
-      <div className="mx-auto max-w-[80rem] px-6">
-        <SectionHeading
-          kicker="THE LEADERSHIP EXPERIENCE"
-          title="Five areas of leadership development."
-        />
+    <section id="experience" className="py-24 lg:py-32 scroll-mt-16">
+      <div className="mx-auto max-w-[74rem] px-6">
+        <div className="mx-auto mb-14 max-w-[46rem] text-center lg:mb-16">
+          <p className="fade-in visible mb-5 inline-flex items-center gap-2.5 text-micro font-semibold uppercase text-muted">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
+            THE LEADERSHIP EXPERIENCE
+          </p>
+          <h2 className="rise visible font-display text-h2 font-semibold uppercase tracking-tight text-ink">
+            Five areas of leadership development.
+          </h2>
+        </div>
 
-        <PillarMosaic tiles={tiles} />
+        <LeadershipCards items={items} galleryShots={galleryShots} />
       </div>
     </section>
   );
