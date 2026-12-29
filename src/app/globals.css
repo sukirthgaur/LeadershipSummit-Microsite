@@ -16,7 +16,7 @@
 
   /* ---- Semantic aliases. Colour named by job, not by hue. ---- */
   --color-ink: #101d22; /* body text — a teal-black, not a neutral grey */
-  --color-muted: #5c6b70;
+  --color-muted: #4b5d63; /* deepened slightly for crisp AA+ readability */
   --color-rule: rgba(24, 57, 68, 0.14);
   --color-rule-light: rgba(255, 255, 255, 0.16);
   --color-surface: var(--color-cream);
@@ -37,8 +37,8 @@
          the tail is what renders during the FOUT, and a serif there would flash the
          exact letterforms this system replaced. Nasalization slots in ahead of
          Jakarta once the licensed files exist. ---- */
-  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
-  --font-display: /* var(--font-nasalization), */ var(--font-jakarta), ui-sans-serif,
+  --font-sans: var(--font-ppmori), var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-ppmori), var(--font-poppins), var(--font-jakarta), ui-sans-serif,
     system-ui, sans-serif;
 
   /* ---- Type scale. Replaces ~30 one-off clamps. Headlines get weight from size.
@@ -106,6 +106,8 @@
      `font-*` utility at a call site still overrides it. */
   .font-display {
     font-weight: 600;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
   /* One visible focus ring for everything. The old design had none. */
@@ -292,6 +294,106 @@
     height: 1px;
     background: currentColor;
   }
+
+  /* ---------------------------------------------------------------
+     Refined ambient hero backdrop & minimal motion system.
+     Shared across Home, Sessions, Itinerary, Speakers, and FAQ.
+     --------------------------------------------------------------- */
+  .hero-backdrop {
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    background:
+      radial-gradient(ellipse 62% 76% at 0% 34%, rgba(248, 194, 162, 0.54) 0%, rgba(248, 194, 162, 0) 72%),
+      radial-gradient(ellipse 62% 80% at 100% 30%, rgba(145, 216, 226, 0.58) 0%, rgba(145, 216, 226, 0) 72%),
+      linear-gradient(180deg, #f8fcfc 0%, #f3f9fa 68%, #f6fafb 100%);
+  }
+  .hero-backdrop::before {
+    content: "";
+    position: absolute;
+    inset: -12%;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at 18% 42%, rgba(248, 194, 162, 0.24) 0%, transparent 45%),
+      radial-gradient(circle at 82% 36%, rgba(125, 216, 229, 0.26) 0%, transparent 46%);
+    animation: hero-glow-drift 16s ease-in-out infinite alternate;
+    will-change: transform, opacity;
+  }
+
+  /* Staggered hero entrance — smooth cubic-bezier rise, GPU-only. */
+  .hero-enter {
+    animation: hero-enter 0.78s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(var(--d, 0) * 75ms);
+  }
+
+  /* Subtle accent bar breathing on Coming Soon cards. */
+  .accent-bar-breathe {
+    animation: bar-breathe 3.8s ease-in-out infinite;
+    transform-origin: center;
+  }
+
+  /* Gentle reveal when a native <details> FAQ section opens. */
+  details[open] > .faq-panel {
+    animation: faq-open 0.38s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  /* Soft tactile lift on cards. */
+  .card-lift {
+    transition:
+      transform 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 0.35s ease;
+  }
+  .card-lift:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 26px 64px rgba(24, 57, 68, 0.1);
+  }
+
+  @keyframes hero-glow-drift {
+    0% {
+      transform: translate3d(-1.5%, -1%, 0) scale(1);
+      opacity: 0.85;
+    }
+    100% {
+      transform: translate3d(1.5%, 1.5%, 0) scale(1.04);
+      opacity: 1;
+    }
+  }
+
+  @keyframes hero-enter {
+    0% {
+      opacity: 0;
+      transform: translate3d(0, 14px, 0);
+    }
+    100% {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+  }
+
+  @keyframes bar-breathe {
+    0%,
+    100% {
+      opacity: 0.82;
+      transform: scaleX(1);
+    }
+    50% {
+      opacity: 1;
+      transform: scaleX(1.18);
+    }
+  }
+
+  @keyframes faq-open {
+    0% {
+      opacity: 0;
+      transform: translate3d(0, -6px, 0);
+    }
+    100% {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+  }
 }
 
 /* Motion is decoration; the content is not. Everything resolves instantly. */
@@ -300,11 +402,21 @@
   .fade-in,
   .img-in,
   .row-in,
-  .img-in :is(img, video) {
+  .img-in :is(img, video),
+  .hero-enter,
+  .accent-bar-breathe,
+  details[open] > .faq-panel {
     opacity: 1;
     clip-path: none;
     transform: none;
     transition: none;
+    animation: none;
+  }
+  .hero-backdrop::before {
+    animation: none;
+  }
+  .card-lift:hover {
+    transform: none;
   }
   .cta-arrow {
     transition: none;

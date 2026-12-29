@@ -12,25 +12,34 @@ export default function FaqPage() {
   return (
     <div className="bg-[#f6fafb]">
       {/* Hero + Accordion overlapping the soft peach-to-aqua Figma backdrop */}
-      <section className="relative isolate overflow-hidden bg-[radial-gradient(ellipse_62%_78%_at_0%_20%,rgba(248,194,162,0.52)_0%,rgba(248,194,162,0)_72%),radial-gradient(ellipse_62%_82%_at_100%_18%,rgba(145,216,226,0.58)_0%,rgba(145,216,226,0)_72%),linear-gradient(180deg,#f8fcfc_0%,#f3f9fa_45%,#f6fafb_100%)] px-6 pt-36 pb-20 lg:pt-44 lg:pb-28">
-        <div className="mx-auto max-w-[52rem] text-center">
-          <p className="fade-in visible mb-6 inline-flex items-center gap-2.5 text-micro font-semibold uppercase text-muted">
+      <section className="hero-backdrop px-6 pt-36 pb-20 lg:pt-44 lg:pb-28">
+        <div className="mx-auto max-w-[56rem] text-center">
+          <p
+            className="hero-enter mb-5 inline-flex items-center gap-2.5 text-micro font-semibold uppercase tracking-[0.16em] text-muted"
+            style={{ "--d": 0 } as React.CSSProperties}
+          >
             <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
             FAQ
           </p>
 
-          <h1 className="rise visible mx-auto max-w-[14ch] font-display text-display font-semibold uppercase tracking-tight text-ink">
+          <h1
+            className="hero-enter mx-auto max-w-[18ch] font-display text-[clamp(2.25rem,4.2vw,3.65rem)] leading-[1.12] font-semibold tracking-[-0.02em] text-ink text-balance"
+            style={{ "--d": 1 } as React.CSSProperties}
+          >
             Everything you need to know.
           </h1>
 
-          <p className="fade-in visible mx-auto mt-6 max-w-[52ch] text-lead text-ink/75">
+          <p
+            className="hero-enter mx-auto mt-6 max-w-[54ch] text-[0.975rem] leading-[1.7] text-ink/75 sm:text-[1.05rem]"
+            style={{ "--d": 2 } as React.CSSProperties}
+          >
             Before, during and after the Summit - the details that matter, grouped by topic. If
             something isn&apos;t covered here, reach out to the BOT Summit team and we&apos;ll be
             happy to help.
           </p>
         </div>
 
-        <div className="mx-auto mt-14 max-w-[74rem] lg:mt-16">
+        <div className="hero-enter mx-auto mt-14 max-w-[74rem] lg:mt-16" style={{ "--d": 3 } as React.CSSProperties}>
           <FaqSection categories={faqCategories} />
         </div>
       </section>

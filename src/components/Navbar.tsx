@@ -23,7 +23,7 @@ const Wordmark = () => (
     <img
       src="/assets/bot-logo-dark.svg"
       alt="BOT Consulting"
-      className="h-8 md:h-9 w-auto transition-opacity hover:opacity-85"
+      className="h-9 md:h-10 w-auto transition-opacity hover:opacity-85"
     />
   </a>
 );
@@ -56,12 +56,14 @@ export default function Navbar() {
   };
 
   return (
-    <nav className="fixed top-0 left-0 z-100 w-full border-b border-teal-dark/5 bg-white/75 backdrop-blur-md">
-      <div className="mx-auto flex max-w-[80rem] items-center justify-between gap-4 px-6 py-3.5">
-        <Wordmark />
+    <nav className="fixed top-0 left-0 z-100 w-full bg-transparent pointer-events-none">
+      <div className="mx-auto flex max-w-[82rem] items-center justify-between gap-4 px-6 py-5">
+        <div className="pointer-events-auto">
+          <Wordmark />
+        </div>
 
-        {/* Centered floating white navigation pill matching Figma */}
-        <div className="hidden items-center gap-1 rounded-full border border-teal-dark/10 bg-white/95 p-1.5 shadow-[0_8px_30px_rgba(24,57,68,0.07)] lg:flex">
+        {/* Centered floating white navigation pill */}
+        <div className="pointer-events-auto hidden items-center gap-1.5 rounded-full border border-teal-dark/6 bg-white/95 p-2.5 shadow-[0_12px_40px_rgba(24,57,68,0.08)] backdrop-blur-md lg:flex">
           {navLinks.map((link) => {
             const active = isLinkActive(link.href);
             return (
@@ -76,10 +78,10 @@ export default function Navbar() {
                       : undefined
                 }
                 aria-current={active ? "page" : undefined}
-                className={`rounded-full px-4 py-2 text-micro font-semibold tracking-normal uppercase transition-all duration-300 ${
+                className={`rounded-full px-5 py-2.5 text-[0.78rem] tracking-[0.06em] whitespace-nowrap uppercase transition-all duration-300 ${
                   active
-                    ? "bg-panel-cyan text-teal-dark"
-                    : "text-ink/70 hover:bg-panel-cyan/45 hover:text-teal-dark"
+                    ? "bg-[#e5f0f2] font-semibold text-teal-dark"
+                    : "font-normal text-ink/75 hover:bg-[#e5f0f2]/55 hover:text-teal-dark"
                 }`}
               >
                 {link.label}
@@ -88,17 +90,17 @@ export default function Navbar() {
           })}
           <Link
             href="/#contact"
-            className="ml-1 rounded-full bg-teal-dark px-5 py-2 text-micro font-semibold tracking-normal whitespace-nowrap text-white uppercase transition-colors duration-300 hover:bg-teal-base"
+            className="ml-1.5 rounded-full bg-teal-dark px-7 py-2.5 text-[0.78rem] font-medium tracking-[0.06em] whitespace-nowrap text-white uppercase transition-colors duration-300 hover:bg-teal-base"
           >
             Contact Us
           </Link>
         </div>
 
         {/* Spacer to keep pill visually centered on desktop */}
-        <div className="hidden w-32 lg:block" aria-hidden="true" />
+        <div className="hidden w-36 lg:block" aria-hidden="true" />
 
         {/* Mobile actions */}
-        <div className="flex items-center gap-3 lg:hidden">
+        <div className="pointer-events-auto flex items-center gap-3 lg:hidden">
           <Link
             href="/#contact"
             className="rounded-full bg-teal-dark px-4 py-2 text-micro font-semibold tracking-normal whitespace-nowrap text-white uppercase transition-colors duration-300 hover:bg-teal-base"

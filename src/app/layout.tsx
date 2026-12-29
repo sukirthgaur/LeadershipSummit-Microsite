@@ -24,9 +24,46 @@ const jakarta = localFont({
   variable: "--font-jakarta",
 });
 
+const ppmori = localFont({
+  src: [
+    {
+      path: "./fonts/PPMori-Extralight.otf",
+      style: "normal",
+      weight: "200",
+    },
+    {
+      path: "./fonts/PPMori-ExtralightItalic.otf",
+      style: "italic",
+      weight: "200",
+    },
+    {
+      path: "./fonts/PPMori-Regular.otf",
+      style: "normal",
+      weight: "400",
+    },
+    {
+      path: "./fonts/PPMori-RegularItalic.otf",
+      style: "italic",
+      weight: "400",
+    },
+    {
+      path: "./fonts/PPMori-SemiBold.otf",
+      style: "normal",
+      weight: "600",
+    },
+    {
+      path: "./fonts/PPMori-SemiBoldItalic.otf",
+      style: "italic",
+      weight: "600",
+    },
+  ],
+  display: "swap",
+  variable: "--font-ppmori",
+});
+
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
   variable: "--font-poppins",
 });
@@ -57,7 +94,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
      `overflow-x: hidden` on <body> makes it a scroll container, which silently disables
      `position: sticky` for everything inside it. See the note on the rule. */
   return (
-    <html lang="en" className={`${jakarta.variable} ${poppins.variable} scroll-smooth`}>
+    <html lang="en" className={`${ppmori.variable} ${jakarta.variable} ${poppins.variable} scroll-smooth`}>
       <body className="bg-surface font-sans text-ink antialiased">
         <Navbar />
         {children}

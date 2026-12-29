@@ -1,76 +1,122 @@
 import type { FaqCategory } from "@/types";
-import { SUMMIT_EMAIL } from "@/data/site";
+import { HIGHLIGHTS_HREF, SUMMIT_EMAIL } from "@/data/site";
 
 export const faqCategories: FaqCategory[] = [
   {
     icon: "pin",
-    title: "About GCC Leadership Summit 2027",
+    title: "About the Summit",
     questions: [
       {
-        question: "What is the GCC Leadership Summit?",
+        question: "What is the GCC Leadership Summit 2027?",
         answers: [
           {
-            text: "The GCC Leadership Summit is BOT Consulting’s annual gathering dedicated to developing the leaders who build and run Global Capability Centres. It brings together senior GCC leaders, founders, partners, experienced industry voices and aspiring leaders for three days of learning, candid conversations and shared experiences.",
-          },
-          {
-            text: "Through leadership sessions, fireside conversations and opportunities to learn from peers, the summit explores the capabilities required to lead growing GCCs.",
-          },
-          {
-            text: "The summit is anchored in the theme “Leading What’s Next, Together.” It reflects BOT’s belief that building successful GCCs also means building the leaders who will lead them.",
+            text: "A three-day residential leadership experience for GCC leaders, hosted by BOT Consulting. It offers honest conversations about real business challenges and space to step back from everyday execution. The theme is “Leading What’s Next, Together.”",
           },
         ],
       },
       {
-        question: "When and where is the Summit?",
-        answers: [{ text: "19–21 February 2027 · Yaan, Udaipur, Rajasthan, India." }],
-      },
-      {
-        question: "Who can attend?",
+        question: "When and where is it?",
         answers: [
           {
-            text: "The Summit is an invitation-led gathering for selected founders, partners, advisors, industry speakers, existing GCC leaders and aspiring leaders.",
+            text: "19–21 February 2027 at YAAN Wellness Retreat Resort, Udaipur, Rajasthan, India.",
           },
         ],
       },
       {
-        question: "What is the theme of the Summit?",
-        answers: [{ text: "Leading What's Next, Together." }],
+        question: "Why is BOT hosting it?",
+        answers: [
+          {
+            text: "Growth brings opportunity and complexity. The question is no longer only how fast your GCC can grow, but whether your leaders are ready to lead what comes next. The Summit is BOT’s investment in stronger leaders, stronger teams and more capable GCCs.",
+          },
+        ],
+      },
+      {
+        question: "Has the Summit happened before?",
+        answers: [
+          {
+            text: "Yes. Last year, 47 senior leaders from BOT and our partner ecosystem, including Hakkoda, Cloudsmith, Stridepath, Caylent and Cloud for Good, met to sharpen strategic alignment through roadmap planning. They turned enterprise challenges into disciplined action. The 2027 Summit builds on that foundation with a focus on developing GCC leaders.",
+          },
+          {
+            text: "Watch the 2026 recap video",
+            href: HIGHLIGHTS_HREF,
+          },
+        ],
+      },
+      {
+        question: "What will I leave with?",
+        answers: [
+          {
+            text: "Three things: Clarity, Ownership and Connections.",
+          },
+          {
+            label: "Clarity",
+            text: "Clarity on what your leaders and teams need next.",
+          },
+          {
+            label: "Ownership",
+            text: "Ownership of the commitments you make.",
+          },
+          {
+            label: "Connections",
+            text: "Connections with peers you can call on after the event.",
+          },
+        ],
       },
     ],
   },
   {
     icon: "check",
-    title: "Invitation & RSVP",
+    title: "Who attends, invitations and RSVP",
     questions: [
       {
-        question: "How do I confirm my presence?",
+        question: "Who is the Summit for?",
         answers: [
           {
-            text: "Invited guests will receive an invitation with the RSVP instructions. Please use the confirmation link or details provided in your invitation.",
+            text: "About 50 senior leaders, by invitation only.",
           },
         ],
       },
       {
-        question: "Can I update my RSVP?",
+        question: "I have not been invited. Can I attend?",
         answers: [
           {
-            text: "Yes. If your availability or travel plans change after submitting your RSVP, please contact the BOT Summit team.",
+            text: "Attendance is by invitation. If you would like to be considered, speak to your BOT relationship representative or write to the Summit team below. The Summit team confirms all attendance.",
+          },
+          {
+            text: SUMMIT_EMAIL,
+            href: `mailto:${SUMMIT_EMAIL}`,
           },
         ],
       },
       {
-        question: "What information will I need during RSVP?",
+        question: "How do I confirm my place?",
         answers: [
           {
-            text: "The RSVP process may request your contact details, travel information, arrival and departure dates, dietary requirements and any other details needed to coordinate your visit.",
+            text: "Use the RSVP form linked in your invitation.",
           },
         ],
       },
       {
-        question: "Can I nominate someone from my organisation?",
+        question: "What will the RSVP form ask?",
         answers: [
           {
-            text: "Please contact your BOT relationship representative to discuss nominations and availability. Attendance is subject to confirmation by the Summit team.",
+            text: "Your contact details, travel information, arrival and departure dates, dietary requirements and any other details needed to coordinate your visit.",
+          },
+        ],
+      },
+      {
+        question: "Can I change my RSVP?",
+        answers: [
+          {
+            text: "Yes. If your plans change after you submit, contact the Summit team at partnersummit@botconsulting.io.",
+          },
+        ],
+      },
+      {
+        question: "Can I nominate a colleague, or send someone in my place?",
+        answers: [
+          {
+            text: "Talk to your BOT relationship representative about nominations and availability. Attendance is subject to confirmation by the Summit team.",
           },
         ],
       },
@@ -78,57 +124,74 @@ export const faqCategories: FaqCategory[] = [
   },
   {
     icon: "session",
-    title: "Summit Programme & Sessions",
+    title: "Programme and the five leadership tracks",
     questions: [
       {
-        question: "What can I expect during the Summit?",
+        question: "What happens over the three days?",
         answers: [
           {
-            text: "The three-day programme will bring together industry perspectives, leadership conversations and focused learning across five areas: Situational Leadership®, CliftonStrengths® (from Gallup), Consulting Mindset, Stakeholder Influence & Ownership, Leading Teams in the AI Era, and Talent Development & Leadership Pipeline.",
-          },
-          {
-            text: "The programme will also include opportunities to exchange experiences with fellow participants. The detailed schedule will be shared with confirmed attendees.",
+            text: "A mix of hands-on workshops, GCC immersion exercises, a keynote, conversations and peer roundtables. The programme also includes Giving Back with Śrī, a cultural evening and awards. The aim is practical learning you can apply when you are back at work.",
           },
         ],
       },
       {
-        question: "What are the five leadership development areas about?",
+        question: "What are the five leadership tracks?",
         answers: [
           {
-            label: "Situational Leadership®",
+            label: "1. Situational Leadership®",
             text: "Diagnose what each team member needs to succeed, provide the right mix of direction and support, and adapt your leadership style as individuals grow.",
           },
           {
-            label: "CliftonStrengths® (from Gallup)",
+            label: "2. CliftonStrengths® (from Gallup)",
             text: "Learn how you can help managers and teams appreciate the unique strengths of others.",
           },
           {
-            label: "Consulting Mindset, Stakeholder Influence & Ownership",
+            label: "3. Consulting Mindset, Stakeholder Influence and Ownership",
             text: "Think like an advisor and own outcomes.",
           },
           {
-            label: "Leading Teams in the AI Era",
+            label: "4. Leading Teams in the AI Era",
             text: "Rethink roles and ways of working, keeping human judgement at the centre.",
           },
           {
-            label: "Talent Development & Leadership Pipeline",
+            label: "5. Talent Development and Leadership Pipeline",
             text: "Prepare the leaders your GCC will need tomorrow.",
           },
         ],
       },
       {
-        question: "Will there be any preparation before the Summit?",
+        question: "Is there preparation before the Summit?",
         answers: [
           {
-            text: "Participants will receive relevant information and preparation instructions ahead of the event.",
+            text: "Yes. Participants receive preparation instructions ahead of the event. The Summit includes pre-work, the CliftonStrengths Assessment and the Situational Leadership Workshop.",
           },
         ],
       },
       {
-        question: "Will I receive anything to take back to my organisation?",
+        question: "Where can I see the schedule?",
         answers: [
           {
-            text: "The Summit is designed to connect leadership learning with practical development priorities. Participants will work towards a written plan and commitments that can be revisited after the event.",
+            text: "The Itinerary page shows the programme outline. Confirmed attendees receive session timings and participation details early in January 2027.",
+          },
+          {
+            text: "View the Itinerary",
+            href: "/itinerary",
+          },
+        ],
+      },
+      {
+        question: "Who will lead the sessions?",
+        answers: [
+          {
+            text: "The line of speakers will be announced soon. We are striving to bring world-class trainers and concepts for building the Leadership Pipeline.",
+          },
+        ],
+      },
+      {
+        question: "What will I take back to my organisation?",
+        answers: [
+          {
+            text: "You leave with a written plan and commitments you can revisit after the event, linked to your own leadership priorities.",
           },
         ],
       },
@@ -142,7 +205,7 @@ export const faqCategories: FaqCategory[] = [
         question: "How should I plan my travel?",
         answers: [
           {
-            text: "The Summit will take place at Yaan, Udaipur, Rajasthan, India.",
+            text: "The Summit will take place at YAAN Wellness Retreat Resort, Udaipur, Rajasthan, India.",
           },
           {
             text: "Confirmed attendees will receive travel guidance, including relevant arrival and departure information, ahead of the Summit.",
@@ -224,7 +287,7 @@ export const faqCategories: FaqCategory[] = [
     questions: [
       {
         question: "Where will the Summit take place?",
-        answers: [{ text: "The GCC Leadership Summit will be hosted at Yaan, Udaipur, Rajasthan, India." }],
+        answers: [{ text: "The GCC Leadership Summit will be hosted at YAAN Wellness Retreat Resort, Udaipur, Rajasthan, India." }],
       },
       {
         question: "Where will I stay?",

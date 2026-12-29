@@ -39,23 +39,23 @@ export default function FaqSection({ categories }: Props) {
           open={index === 0}
           className="group scroll-mt-24 bg-white transition-colors duration-300 open:bg-[linear-gradient(135deg,#eef9fa_0%,#f7fcfc_100%)]"
         >
-          <summary className="flex cursor-pointer list-none items-center gap-4 px-6 py-6 sm:px-8 sm:py-7 [&::-webkit-details-marker]:hidden">
+          <summary className="flex cursor-pointer list-none items-center gap-4 px-6 py-5 sm:px-8 sm:py-6 [&::-webkit-details-marker]:hidden">
             <span
               aria-hidden="true"
-              className="h-2 w-2 shrink-0 rounded-full bg-cyan-bright transition-colors duration-300 group-open:bg-accent group-hover:bg-accent"
+              className="h-2 w-2 shrink-0 rounded-full bg-cyan-bright transition-all duration-300 group-open:scale-110 group-open:bg-accent group-hover:bg-accent"
             />
-            <h2 className="flex-1 font-display text-h3 font-semibold uppercase tracking-wide text-ink transition-colors duration-300 group-hover:text-teal-mid">
+            <h2 className="flex-1 font-display text-[1.08rem] leading-[1.3] font-semibold tracking-[-0.01em] text-ink transition-colors duration-300 group-hover:text-teal-mid sm:text-[1.22rem]">
               {category.title}
             </h2>
             <span
               aria-hidden="true"
-              className="text-lead text-muted transition-transform duration-300 group-open:rotate-180"
+              className="text-base text-muted transition-transform duration-300 group-open:rotate-180"
             >
               &darr;
             </span>
           </summary>
 
-          <div className="px-6 pb-9 sm:pl-14 sm:pr-10">
+          <div className="faq-panel px-6 pb-8 sm:pl-14 sm:pr-10">
             {category.questions.map((entry) => (
               <div key={entry.question} className="mt-8 first:mt-0">
                 <h3 className="mb-2 text-small font-semibold text-ink">{entry.question}</h3>
@@ -74,6 +74,9 @@ export default function FaqSection({ categories }: Props) {
                       {answer.href ? (
                         <a
                           href={answer.href}
+                          {...(answer.href.startsWith("http")
+                            ? { target: "_blank", rel: "noopener noreferrer" }
+                            : {})}
                           className="font-semibold text-teal-mid underline decoration-teal-mid/30 underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
                         >
                           {answer.text}

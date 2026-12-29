@@ -183,6 +183,7 @@ export default function LeadershipCards({
                       <Photo
                         shot={item.shot}
                         sizes="(max-width: 1024px) 92vw, 40rem"
+                        priority={index === 0}
                       />
                     </div>
                   </div>
@@ -208,11 +209,11 @@ export default function LeadershipCards({
                       </span>
                     </div>
 
-                    <h3 className="font-display text-h3 font-semibold uppercase tracking-tight text-ink lg:text-[1.7rem] lg:leading-[1.18]">
+                    <h3 className="font-display text-[clamp(1.25rem,1.9vw,1.6rem)] leading-[1.24] font-semibold tracking-[-0.015em] text-ink text-balance">
                       {item.title}
                     </h3>
 
-                    <p className="mt-4 max-w-[44ch] text-small leading-relaxed text-muted lg:text-[0.95rem]">
+                    <p className="mt-4 max-w-[44ch] text-[0.925rem] leading-[1.68] text-muted">
                       {item.body}
                     </p>
                   </div>
@@ -237,7 +238,7 @@ export default function LeadershipCards({
           {galleryShots.map((shot, idx) => (
             <div
               key={shot.src ?? idx}
-              className="card-xl row-in visible group relative aspect-[4/5] overflow-hidden border border-teal-dark/8 bg-white shadow-[0_14px_36px_rgba(24,57,68,0.06)]"
+              className="card-xl card-lift row-in visible group relative aspect-[4/5] overflow-hidden border border-teal-dark/8 bg-white shadow-[0_14px_36px_rgba(24,57,68,0.06)]"
               style={{ "--i": idx } as React.CSSProperties}
             >
               <div className="absolute inset-0 transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.05]">

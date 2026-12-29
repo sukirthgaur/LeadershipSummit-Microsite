@@ -27,7 +27,7 @@ export default function Footer() {
                 className="h-8 w-auto"
               />
             </a>
-            <p className="mt-5 font-display text-lg font-semibold uppercase tracking-wide text-teal-dark">
+            <p className="mt-5 font-display text-lg font-semibold tracking-[-0.01em] text-teal-dark">
               GCC Leadership Summit 2027
             </p>
             <p className="mt-1 text-small text-ink/75">
