@@ -10,7 +10,6 @@ export default function Travel({ shot }: { shot: Shot }) {
       <div className="mx-auto max-w-[74rem]">
         <div className="mx-auto mb-14 max-w-[44rem] text-center">
           <p className="fade-in visible mb-4 inline-flex items-center gap-2.5 text-micro font-semibold uppercase tracking-[0.16em] text-muted">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
             TRAVEL &amp; VISA ASSISTANCE
           </p>
           <h2 className="rise visible font-display text-[clamp(1.85rem,3.2vw,2.6rem)] leading-[1.15] font-semibold tracking-[-0.02em] text-ink text-balance">

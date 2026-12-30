@@ -9,7 +9,6 @@ export default function Hero() {
           className="hero-enter mb-6 inline-flex items-center gap-2.5 text-micro font-semibold uppercase tracking-[0.16em] text-muted"
           style={{ "--d": 0 } as React.CSSProperties}
         >
-          <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
           BOT CONSULTING PRESENTS
         </p>
 
